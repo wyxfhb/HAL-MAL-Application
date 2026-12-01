@@ -10,9 +10,9 @@
   "worker_layer": "seed-only-copy",
   "copied_from_base": true,
   "image_ref": "ghcr.io/wyxfhb/hal-mal-application-labview:win-b4e981c67dd2",
-  "build_date": "2026-11-01T11:10:00Z",
+  "build_date": "2026-12-01T22:24:47Z",
   "git_sha": "eb3159c9df4435ce516614e132b18cc6d7fb8489",
-  "run_url": "https://github.com/wyxfhb/HAL-MAL-Application/actions/runs/41300579122",
+  "run_url": "https://github.com/wyxfhb/HAL-MAL-Application/actions/runs/46759137220",
   "vipc": [
     {
       "file": "ci-tooling.vipc",
